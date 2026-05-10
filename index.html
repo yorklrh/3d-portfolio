@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <title>York -- 3D Creator</title>
+    <script>
+      /**
+       * Defensive fix for environments (like some restricted iframes) where 
+       * window.fetch is defined as a getter-only property.
+       * Some libraries attempt to patch 'fetch' by direct assignment (window.fetch = ...),
+       * which throws a TypeError in these environments.
+       */
+      (function() {
+        try {
+          const originalFetch = window.fetch;
+          // Attempt to redefine the property with a no-op setter to prevent crashes
+          Object.defineProperty(window, 'fetch', {
+            configurable: true,
+            enumerable: true,
+            get: function() { return originalFetch; },
+            set: function() { 
+              console.warn('Blocked attempt to overwrite window.fetch (read-only in this environment)');
+            }
+          });
+        } catch (e) {
+          // If we can't redefine it, it's likely already locked by the environment.
+          // We've done what we can to prevent the crash from direct assignment 
+          // if the environment allows redefinition.
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
