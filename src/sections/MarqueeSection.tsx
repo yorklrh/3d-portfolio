@@ -10,6 +10,10 @@ import marqueeImg1_4 from '../assets/images/regenerated_image_1778402239903.gif'
 import marqueeImg2_1 from '../assets/images/regenerated_image_1778407094321.gif';
 import marqueeImg2_2 from '../assets/images/regenerated_image_1778410139974.jpg';
 import marqueeImg2_6 from '../assets/images/regenerated_image_1778408143559.gif';
+import marqueeImg1_6 from '../assets/images/regenerated_image_1778424631867.gif';
+import marqueeImg2_7 from '../assets/images/regenerated_image_1778424639293.gif';
+import marqueeImg1_7 from '../assets/images/regenerated_image_1778426859396.gif';
+import marqueeImg1_8 from '../assets/images/regenerated_image_1778426865346.gif';
 
 const imagesRow1 = [
   marqueeImg1_1,
@@ -17,9 +21,9 @@ const imagesRow1 = [
   marqueeImg1_3,
   marqueeImg1_4,
   marqueeImg1_5,
-  "https://motionsites.ai/assets/hero-transform-data-preview-Cx5OU29N.gif",
-  "https://motionsites.ai/assets/hero-vitara-preview-Cjz2QYyU.gif",
-  "https://motionsites.ai/assets/hero-terra-preview-BFjrCr7T.gif",
+  marqueeImg1_6,
+  marqueeImg1_7,
+  marqueeImg1_8,
   "https://motionsites.ai/assets/hero-skyelite-preview-DHaZIgUv.gif",
   "https://motionsites.ai/assets/hero-aethera-preview-DknSlcTa.gif",
   "https://motionsites.ai/assets/hero-designpro-preview-D8c5_een.gif",
@@ -32,7 +36,7 @@ const imagesRow2 = [
   marqueeImg2_4,
   marqueeImg2_5,
   marqueeImg2_6,
-  "https://motionsites.ai/assets/hero-new-era-preview-CocuDUm9.gif",
+  marqueeImg2_7,
   "https://motionsites.ai/assets/hero-wealth-preview-B70idl_u.gif",
   "https://motionsites.ai/assets/hero-luminex-preview-CxOP7ce6.gif",
   "https://motionsites.ai/assets/hero-celestia-preview-0yO3jXO8.gif",
